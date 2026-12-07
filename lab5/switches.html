@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Мои клавиатуры</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="switches.js" defer></script>
+</head>
+<body class="page page--grid">
+    <div class="header">
+        <span class="header__logo" aria-label="Логотип: клавиша К">К</span>
+        <h1>Мои клавиатуры</h1>
+    </div>
+    <nav class="menu">
+        <a class="menu__link" href="index.html">Главная</a>
+        <a class="menu__link" href="keyboards.html">Мои клавиатуры</a>
+        <a class="menu__link menu__link--active" href="switches.html">Архив свитчей</a>
+        <a class="menu__link" href="form.html">Моя сборка</a>
+        <a class="menu__link" href="gallery.html">Галерея</a>
+    </nav>
+    <div class="content">
+        <h2>Архив свитчей</h2>
+        <p id="switches-status" role="status"></p>
+        <div class="switches">
+        <div class="switches__description">
+        <p>Свитч — это переключатель под каждой клавишей. Что это такое, можно почитать на <a href="https://ru.wikipedia.org/wiki/Механическая_клавиатура">Википедии</a>.</p>
+        <p>Первый запатентованный механический переключатель Cherry MX:</p>
+        <img src="img/cherry.jpg" alt="Cherry MX" class="switches__photo">
+        </div>
+        <div class="table-wrapper">
+        <table class="table">
+            <thead>
+            <tr>
+                <th class="table__cell table__cell--left">Свитч</th>
+                <th class="table__cell table__cell--center">Тип</th>
+                <th class="table__cell table__cell--right">Усилие, г</th>
+            </tr>
+            </thead>
+            <tbody id="switches-body"></tbody>
+        </table>
+        </div>
+        </div>
+    </div>
+    <div class="footer">
+        <p>Лабораторная работа №5</p>
+    </div>
+</body>
+</html>
