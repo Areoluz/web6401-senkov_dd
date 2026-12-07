@@ -1,0 +1,38 @@
+{
+    "/switches": {
+        "get": {
+            "data": [
+                {
+                    "name": "Cherry MX Black",
+                    "type": "Линейный",
+                    "force": 67.0
+                },
+                {
+                    "name": "HMX Vintage Citrus",
+                    "type": "Линейный",
+                    "force": 63.5
+                },
+                {
+                    "name": "SWK Neon",
+                    "type": "Линейный",
+                    "force": 68.0
+                },
+                {
+                    "name": "HMX White Fox v2",
+                    "type": "Линейный",
+                    "force": 63.5
+                },
+                {
+                    "name": "WS Silent Linear",
+                    "type": "Линейный",
+                    "force": 57.0
+                }
+            ]
+        }
+    },
+    "/keyboards": {
+        "post": {
+            "message": "Данные получены"
+        }
+    }
+}
